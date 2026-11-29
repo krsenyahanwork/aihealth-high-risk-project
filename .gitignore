@@ -1,0 +1,33 @@
+# Generated outputs and stored result evidence
+outputs/
+evidence/
+*.html
+!app/index.template.html
+package_manifest.json
+# Local environments and secrets
+.env
+.env.*
+*.env
+.venv/
+venv/
+env/
+requirements-original-environment.txt
+# Private data, models, and caches
+.private/
+data/
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.csv
+*.parquet
+*.png
+*.pdf
+*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
